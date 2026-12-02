@@ -44,7 +44,7 @@ ext {
     searchVersion = '2.1.5'
     taxiVersion = '3.2.7'
     scanVersion = '2.2.3'
-    transpoVersion = '3.2.5'
+    transpoVersion = '3.2.6'
     evchargingVersion = '3.2.4'
     tripoVersion = '3.2.6'
     mobilitySharingVersion = '4.2.8'
